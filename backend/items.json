@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Mobiles",
+    "category": "Electronics",
+    "quantity": 50,
+    "location": "Chennai",
+    "restockDate": "2025-11-14",
+    "id": 1
+  },
+  {
+    "name": "Costumes",
+    "category": "Shirt",
+    "quantity": 9,
+    "location": "Chennai",
+    "restockDate": "2025-11-14",
+    "id": 2
+  },
+  {
+    "name": "Food",
+    "category": "Food",
+    "quantity": 5,
+    "location": "Chennai",
+    "restockDate": "2025-11-14",
+    "id": 3
+  }
+]
